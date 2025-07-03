@@ -14,6 +14,6 @@ export {
   CustomFilter,
   Footer,
   NavBar,
-  ShowMore,
   SearchBar,
+  ShowMore,
 };
